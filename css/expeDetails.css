@@ -1,0 +1,202 @@
+/* =====================
+   Styles pour la page de détails - Portfolio
+===================== */
+
+/* Styles spécifiques pour la page de détails */
+body {
+    background: var(--bg-secondary);
+}
+
+.details-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 100px 20px 3rem;
+}
+
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 2rem;
+    padding: 0.8rem 1.5rem;
+    border: 2px solid var(--primary-color);
+    border-radius: 25px;
+    transition: var(--transition);
+    background: white;
+}
+
+.back-button:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+.back-button i {
+    transition: var(--transition);
+}
+
+.back-button:hover i {
+    transform: translateX(-3px);
+}
+
+.details-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: var(--shadow-lg);
+    padding: 3rem;
+    margin-bottom: 2rem;
+    animation: fadeInUp 0.5s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details-header {
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.details-title {
+    font-size: 2.5rem;
+    color: var(--text-color);
+    margin-bottom: 0.5rem;
+}
+
+.details-company {
+    font-size: 1.5rem;
+    color: var(--text-light);
+    margin-bottom: 0.8rem;
+}
+
+.details-date {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.details-section {
+    margin-bottom: 2.5rem;
+}
+
+.details-section:last-child {
+    margin-bottom: 0;
+}
+
+.details-section h3 {
+    font-size: 1.5rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.details-section h3::before {
+    content: '';
+    width: 4px;
+    height: 25px;
+    background: var(--primary-color);
+    border-radius: 2px;
+}
+
+.details-description {
+    color: var(--text-light);
+    line-height: 1.8;
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+}
+
+.details-context {
+    background: var(--bg-secondary);
+    padding: 1.2rem 1.5rem;
+    border-left: 4px solid var(--primary-color);
+    border-radius: 5px;
+    color: var(--text-light);
+    font-style: italic;
+    margin-bottom: 1.5rem;
+}
+
+.details-context strong {
+    color: var(--text-color);
+}
+
+.details-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.details-list li {
+    color: var(--text-light);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    padding-left: 2rem;
+    position: relative;
+}
+
+.details-list li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 1rem;
+}
+
+.tech-tag {
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    color: white;
+    padding: 0.6rem 1.3rem;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.3);
+    transition: var(--transition);
+}
+
+.tech-tag:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px -2px rgba(37, 99, 235, 0.4);
+}
+
+/* =====================
+   Responsive
+===================== */
+@media (max-width: 768px) {
+    .details-container {
+        padding-top: 80px;
+    }
+    
+    .details-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .details-title {
+        font-size: 1.8rem;
+    }
+    
+    .details-company {
+        font-size: 1.2rem;
+    }
+}
